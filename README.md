@@ -1,5 +1,7 @@
 # Lucent Photo Co.
 
+**Live demo:** https://rafin-hasan.github.io/landing-photography-studio-2026-11-19/
+
 A single-page landing site (React + Vite + Tailwind CSS) for **Photography Studio**.
 
 ## Run locally
