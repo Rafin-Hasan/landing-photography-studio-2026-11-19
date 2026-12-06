@@ -17,3 +17,12 @@ npm run preview
 ```
 
 The optimized site is written to `dist/`.
+
+## Features
+
+- **Full-Day Coverage** — From getting-ready shots to the last dance.
+- **Fast Turnaround** — Edited galleries delivered within two weeks.
+- **Print & Album Options** — Museum-quality prints and custom albums.
+- Fully responsive layout from mobile to desktop
+- Keyboard-accessible navigation, visible focus states and reduced-motion support
+- Email signup with inline confirmation
